@@ -9,7 +9,7 @@ import WeatherDisplay from './components/WeatherDisplay'
 function App() {
 
   const [city,setCity]=useState("")
-  const [weatherData,setWeatherData]=useState(mockWeatherData)
+  const [weatherData,setWeatherData]=useState(null)
   const [error,setError]=useState(false)
   const [history,setHistory]=useState([])
 
